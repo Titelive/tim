@@ -1,3 +1,5 @@
+/* Capsule du bouton clair / sombre, commune à tous les sites Titelive */
+(function(){if(document.getElementById("ct-js"))return;var b=(document.currentScript&&document.currentScript.src||"").replace(/[^\/]*$/,"");var s=document.createElement("script");s.id="ct-js";s.src=b+"capsule-theme.js?v=3";s.defer=true;(document.head||document.documentElement).appendChild(s)})();
 // Barre de progression, retour en haut, thème clair/sombre mémorisé, apparition au défilement,
 // navigation sans rechargement (la musique continue d'une page à l'autre).
 (function () {
